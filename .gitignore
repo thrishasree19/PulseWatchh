@@ -1,0 +1,45 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Specific Assignment Files
+test_transmission.py
+
+# Pytest & Testing Caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# General Caches
+cache/
+.cache/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit Specific
+.streamlit/secrets.toml
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Node / MERN
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+dist/
+build/
+coverage/
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
